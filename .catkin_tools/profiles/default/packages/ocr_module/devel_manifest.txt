@@ -1,0 +1,6 @@
+ocr_module
+/home/mowen/zhsq_ws/devel/.private/ocr_module/cmake.lock /home/mowen/zhsq_ws/devel/./cmake.lock
+/home/mowen/zhsq_ws/devel/.private/ocr_module/lib/python3/dist-packages/ocr_module/__init__.py /home/mowen/zhsq_ws/devel/lib/python3/dist-packages/ocr_module/__init__.py
+/home/mowen/zhsq_ws/devel/.private/ocr_module/lib/pkgconfig/ocr_module.pc /home/mowen/zhsq_ws/devel/lib/pkgconfig/ocr_module.pc
+/home/mowen/zhsq_ws/devel/.private/ocr_module/share/ocr_module/cmake/ocr_moduleConfig-version.cmake /home/mowen/zhsq_ws/devel/share/ocr_module/cmake/ocr_moduleConfig-version.cmake
+/home/mowen/zhsq_ws/devel/.private/ocr_module/share/ocr_module/cmake/ocr_moduleConfig.cmake /home/mowen/zhsq_ws/devel/share/ocr_module/cmake/ocr_moduleConfig.cmake

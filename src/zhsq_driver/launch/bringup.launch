@@ -1,0 +1,30 @@
+<launch>
+    <!-- ============================================ -->
+    <!-- 1. 硬件驱动层 -->
+    <!-- ============================================ -->
+    
+    <!-- [底盘] 启动底盘驱动节点 -->
+    <node name="newt_node" pkg="car_bringup" type="newt.py" output="screen" />
+    
+    <!-- [摄像头] 启动奥比中光 Dabai DCW2 -->
+    <!-- 注意：默认话题为 /camera/color/image_raw -->
+    <!-- 如果需要修改话题名称，可以使用 remap 或者修改 camera_name 参数 -->
+    <include file="$(find orbbec_camera)/launch/dabai_dcw2.launch">
+        <arg name="camera_name" value="camera"/>
+    </include>
+
+    <!-- ============================================ -->
+    <!-- 2. 导航层 -->
+    <!-- ============================================ -->
+    <!-- 启动导航栈 -->
+    <include file="$(find nav_demo)/launch/nav777.launch" />
+
+    <!-- ============================================ -->
+    <!-- 3. 业务逻辑层 -->
+    <!-- ============================================ -->
+    <!-- 启动巡逻任务主控节点 -->
+    <include file="$(find zhsq_driver)/launch/task.launch">
+        <arg name="camera_topic" value="/camera/color/image_raw"/>
+    </include>
+
+</launch>

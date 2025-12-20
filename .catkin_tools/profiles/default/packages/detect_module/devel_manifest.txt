@@ -1,0 +1,6 @@
+detect_module
+/home/mowen/zhsq_ws/devel/.private/detect_module/cmake.lock /home/mowen/zhsq_ws/devel/./cmake.lock
+/home/mowen/zhsq_ws/devel/.private/detect_module/lib/python3/dist-packages/detect_module/__init__.py /home/mowen/zhsq_ws/devel/lib/python3/dist-packages/detect_module/__init__.py
+/home/mowen/zhsq_ws/devel/.private/detect_module/lib/pkgconfig/detect_module.pc /home/mowen/zhsq_ws/devel/lib/pkgconfig/detect_module.pc
+/home/mowen/zhsq_ws/devel/.private/detect_module/share/detect_module/cmake/detect_moduleConfig.cmake /home/mowen/zhsq_ws/devel/share/detect_module/cmake/detect_moduleConfig.cmake
+/home/mowen/zhsq_ws/devel/.private/detect_module/share/detect_module/cmake/detect_moduleConfig-version.cmake /home/mowen/zhsq_ws/devel/share/detect_module/cmake/detect_moduleConfig-version.cmake

@@ -1,0 +1,10 @@
+<launch>
+    <!-- 相机话题参数，默认值为 /camera/color/image_raw -->
+    <arg name="camera_topic" default="/camera/color/image_raw" />
+
+    <!-- 启动巡逻任务主控节点 -->
+    <node name="zhsq_patrol_task" pkg="zhsq_driver" type="task_main.py" output="screen">
+        <!-- 将参数传递给节点 -->
+        <param name="camera_topic" value="$(arg camera_topic)" />
+    </node>
+</launch>

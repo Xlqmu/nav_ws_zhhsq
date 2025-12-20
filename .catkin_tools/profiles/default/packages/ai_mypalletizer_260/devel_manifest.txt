@@ -1,0 +1,5 @@
+mycobot_ros/mycobot_ai/ai_mypalletizer_260
+/home/mowen/zhsq_ws/devel/.private/ai_mypalletizer_260/cmake.lock /home/mowen/zhsq_ws/devel/./cmake.lock
+/home/mowen/zhsq_ws/devel/.private/ai_mypalletizer_260/lib/pkgconfig/ai_mypalletizer_260.pc /home/mowen/zhsq_ws/devel/lib/pkgconfig/ai_mypalletizer_260.pc
+/home/mowen/zhsq_ws/devel/.private/ai_mypalletizer_260/share/ai_mypalletizer_260/cmake/ai_mypalletizer_260Config-version.cmake /home/mowen/zhsq_ws/devel/share/ai_mypalletizer_260/cmake/ai_mypalletizer_260Config-version.cmake
+/home/mowen/zhsq_ws/devel/.private/ai_mypalletizer_260/share/ai_mypalletizer_260/cmake/ai_mypalletizer_260Config.cmake /home/mowen/zhsq_ws/devel/share/ai_mypalletizer_260/cmake/ai_mypalletizer_260Config.cmake

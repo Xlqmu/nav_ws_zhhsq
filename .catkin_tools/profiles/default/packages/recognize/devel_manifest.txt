@@ -1,0 +1,5 @@
+recognize
+/home/mowen/zhsq_ws/devel/.private/recognize/cmake.lock /home/mowen/zhsq_ws/devel/./cmake.lock
+/home/mowen/zhsq_ws/devel/.private/recognize/lib/pkgconfig/recognize.pc /home/mowen/zhsq_ws/devel/lib/pkgconfig/recognize.pc
+/home/mowen/zhsq_ws/devel/.private/recognize/share/recognize/cmake/recognizeConfig-version.cmake /home/mowen/zhsq_ws/devel/share/recognize/cmake/recognizeConfig-version.cmake
+/home/mowen/zhsq_ws/devel/.private/recognize/share/recognize/cmake/recognizeConfig.cmake /home/mowen/zhsq_ws/devel/share/recognize/cmake/recognizeConfig.cmake

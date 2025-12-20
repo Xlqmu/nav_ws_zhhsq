@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>ocr_module</name>
+  <version>0.0.0</version>
+  <description>The ocr_module package using PaddleOCR</description>
+
+  <maintainer email="user@todo.todo">user</maintainer>
+  <license>TODO</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+  <build_depend>rospy</build_depend>
+  <exec_depend>rospy</exec_depend>
+  <!-- 实际上依赖 python3-paddleocr，但通常不在 package.xml 里强制写 pip 依赖 -->
+</package>

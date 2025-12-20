@@ -1,0 +1,5 @@
+mycobot_ros/mycobot_ai/aikit_280_pi
+/home/mowen/zhsq_ws/devel/.private/aikit_280_pi/cmake.lock /home/mowen/zhsq_ws/devel/./cmake.lock
+/home/mowen/zhsq_ws/devel/.private/aikit_280_pi/lib/pkgconfig/aikit_280_pi.pc /home/mowen/zhsq_ws/devel/lib/pkgconfig/aikit_280_pi.pc
+/home/mowen/zhsq_ws/devel/.private/aikit_280_pi/share/aikit_280_pi/cmake/aikit_280_piConfig.cmake /home/mowen/zhsq_ws/devel/share/aikit_280_pi/cmake/aikit_280_piConfig.cmake
+/home/mowen/zhsq_ws/devel/.private/aikit_280_pi/share/aikit_280_pi/cmake/aikit_280_piConfig-version.cmake /home/mowen/zhsq_ws/devel/share/aikit_280_pi/cmake/aikit_280_piConfig-version.cmake

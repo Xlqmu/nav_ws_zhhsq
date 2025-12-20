@@ -1,0 +1,8 @@
+mycobot_ros/mypalletizer_260/mypalletizer_260_pi_moveit
+/home/mowen/zhsq_ws/devel/.private/mypalletizer_260_pi_moveit/cmake.lock /home/mowen/zhsq_ws/devel/./cmake.lock
+/home/mowen/zhsq_ws/devel/.private/mypalletizer_260_pi_moveit/lib/mypalletizer_260_pi_moveit/cmake.lock /home/mowen/zhsq_ws/devel/lib/mypalletizer_260_pi_moveit/cmake.lock
+/home/mowen/zhsq_ws/devel/.private/mypalletizer_260_pi_moveit/lib/mypalletizer_260_pi_moveit/sync_plan.py /home/mowen/zhsq_ws/devel/lib/mypalletizer_260_pi_moveit/sync_plan.py
+/home/mowen/zhsq_ws/devel/.private/mypalletizer_260_pi_moveit/lib/mypalletizer_260_pi_moveit/path_planning_and_obstacle_avoidance_demo.py /home/mowen/zhsq_ws/devel/lib/mypalletizer_260_pi_moveit/path_planning_and_obstacle_avoidance_demo.py
+/home/mowen/zhsq_ws/devel/.private/mypalletizer_260_pi_moveit/lib/pkgconfig/mypalletizer_260_pi_moveit.pc /home/mowen/zhsq_ws/devel/lib/pkgconfig/mypalletizer_260_pi_moveit.pc
+/home/mowen/zhsq_ws/devel/.private/mypalletizer_260_pi_moveit/share/mypalletizer_260_pi_moveit/cmake/mypalletizer_260_pi_moveitConfig-version.cmake /home/mowen/zhsq_ws/devel/share/mypalletizer_260_pi_moveit/cmake/mypalletizer_260_pi_moveitConfig-version.cmake
+/home/mowen/zhsq_ws/devel/.private/mypalletizer_260_pi_moveit/share/mypalletizer_260_pi_moveit/cmake/mypalletizer_260_pi_moveitConfig.cmake /home/mowen/zhsq_ws/devel/share/mypalletizer_260_pi_moveit/cmake/mypalletizer_260_pi_moveitConfig.cmake

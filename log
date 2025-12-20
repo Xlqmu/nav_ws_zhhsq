@@ -1,0 +1,5 @@
+mowen@mowen-JNE10:~/zhsq_ws$ rosrun zhsq_driver task_main.py
+[rosrun] Couldn't find executable named task_main.py below /home/mowen/zhsq_ws/src/zhsq_driver
+[rosrun] Found the following, but they're either not files,
+[rosrun] or not executable:
+[rosrun]   /home/mowen/zhsq_ws/src/zhsq_driver/scripts/task_main.py

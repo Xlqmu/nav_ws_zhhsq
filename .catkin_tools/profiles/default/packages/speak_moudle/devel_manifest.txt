@@ -1,0 +1,6 @@
+speak_moudle
+/home/mowen/zhsq_ws/devel/.private/speak_moudle/cmake.lock /home/mowen/zhsq_ws/devel/./cmake.lock
+/home/mowen/zhsq_ws/devel/.private/speak_moudle/lib/python3/dist-packages/speak_moudle/__init__.py /home/mowen/zhsq_ws/devel/lib/python3/dist-packages/speak_moudle/__init__.py
+/home/mowen/zhsq_ws/devel/.private/speak_moudle/lib/pkgconfig/speak_moudle.pc /home/mowen/zhsq_ws/devel/lib/pkgconfig/speak_moudle.pc
+/home/mowen/zhsq_ws/devel/.private/speak_moudle/share/speak_moudle/cmake/speak_moudleConfig-version.cmake /home/mowen/zhsq_ws/devel/share/speak_moudle/cmake/speak_moudleConfig-version.cmake
+/home/mowen/zhsq_ws/devel/.private/speak_moudle/share/speak_moudle/cmake/speak_moudleConfig.cmake /home/mowen/zhsq_ws/devel/share/speak_moudle/cmake/speak_moudleConfig.cmake
